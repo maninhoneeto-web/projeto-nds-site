@@ -40,53 +40,53 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 const CORE_SERVICES = [
   {
     id: 'seguranca',
-    title: 'Segurança Eletrônica',
+    title: 'CFTV IP, Câmeras IP & NVRs',
     path: '/seguranca-eletronica',
     tag: 'CFTV IP & Analíticos de IA',
     icon: Camera,
     img: IMAGES.PORTFOLIO_PTZ,
-    desc: 'Câmeras IP 4K Intelbras, gravação em NVR/DVR 24h, inteligência artificial com detecção facial, leitura de placas e centrais de alarme AMT 8000.',
-    highlights: ['Câmeras Speed Dome e Bullet IP', 'Acesso pelo celular sem mensalidade', 'Gravação contínua 24h']
+    desc: 'Projetos e instalação de Câmeras IP 4K Intelbras, gravadores NVR e Multi-HD de alta capacidade, analíticos com detecção facial e leitura de placas, além de centrais de alarme AMT 8000.',
+    highlights: ['Câmeras IP Speed Dome e Bullet PoE', 'Gravadores NVR e armazenamento 24h', 'Manutenção preventiva e corretiva']
   },
   {
     id: 'redes',
-    title: 'Redes de Computadores',
+    title: 'Cabeamento Estruturado & Switches',
     path: '/redes-computadores',
-    tag: 'TI & Infraestrutura',
+    tag: 'Redes Corporativas & Racks',
     icon: Network,
     img: IMAGES.PORTFOLIO_RACK,
-    desc: 'Cabeamento estruturado Cat6 100% cobre, montagem e organização de racks de telecom, switches Gigabit PoE industriais e Wi-Fi de alta densidade.',
-    highlights: ['Racks e Patch Panels organizados', 'Switches PoE gerenciáveis Intelbras', 'Certificação de pontos de rede']
+    desc: 'Cabeamento estruturado Cat6 100% cobre, montagem e reorganização de racks de telecom, patch panels e configuração de switches PoE gerenciáveis com VLANs para CFTV IP e redes corporativas.',
+    highlights: ['Racks, Patch Panels e Cat6 certificado', 'Configuração de Switches PoE e VLANs', 'Infraestrutura para empresas e condomínios']
+  },
+  {
+    id: 'automacao',
+    title: 'Vídeo Porteiro & Portões',
+    path: '/video-porteiro-automacao',
+    tag: 'Solução Complementar • Acessos',
+    icon: BellRing,
+    img: IMAGES.PORTFOLIO_PORTEIRO,
+    desc: 'Serviço complementar de vídeo porteiros inteligentes Intelbras Allo WT7, fechaduras digitais biométricas e automatizadores rápidos para portões residenciais e condominiais.',
+    highlights: ['Atenda e abra o portão pelo smartphone', 'Fechaduras biométricas sem chaves', 'Automatização rápida de portões']
+  },
+  {
+    id: 'cerca',
+    title: 'Cerca Elétrica & Alarmes',
+    path: '/cerca-eletrica',
+    tag: 'Solução Complementar • Perímetro',
+    icon: ShieldAlert,
+    img: IMAGES.SERVICE_CERCA,
+    desc: 'Proteção perimetral complementar com centrais de cerca elétrica Intelbras ELC High Power, hastes em alumínio reforçado, sirenes de 120dB e sensores de barreira.',
+    highlights: ['Choque inibitório legalizado', 'Sirene de alta potência imediata', 'Manutenção de perímetros e disparos']
   },
   {
     id: 'eletrica',
     title: 'Instalações Elétricas',
     path: '/instalacoes-eletricas',
-    tag: 'Residencial & Comercial',
+    tag: 'Solução Complementar • Energia',
     icon: Zap,
     img: IMAGES.SERVICE_ELETRICA,
-    desc: 'Montagem de quadros de distribuição QDC com DPS anti-raios e DR contra choques, circuitos dedicados para segurança, tomadas e iluminação técnica.',
-    highlights: ['Norma NBR 5410 com segurança total', 'Proteção DPS para não queimar CFTV', 'Correção de curtos e fiações antigas']
-  },
-  {
-    id: 'cerca',
-    title: 'Cerca Elétrica',
-    path: '/cerca-eletrica',
-    tag: 'Proteção Perimetral',
-    icon: ShieldAlert,
-    img: IMAGES.SERVICE_CERCA,
-    desc: 'Instalação e manutenção de cercas elétricas com centrais de choque Intelbras ELC High Power, hastes em alumínio reforçado, sirene de 120dB e sensores de barreira.',
-    highlights: ['Choque inibitório legalizado', 'Sirene de alta potência imediata', 'Hastes resistentes ao sol e chuva']
-  },
-  {
-    id: 'automacao',
-    title: 'Vídeo Porteiro & Automação',
-    path: '/video-porteiro-automacao',
-    tag: 'Interfonia & Fechaduras',
-    icon: BellRing,
-    img: IMAGES.PORTFOLIO_PORTEIRO,
-    desc: 'Vídeo porteiros inteligentes Intelbras Allo WT7 touchscreen para atender pelo celular, fechaduras digitais por biometria e motores rápidos para portões.',
-    highlights: ['Atenda e abra o portão pelo smartphone', 'Fechaduras biométricas sem chaves', 'Automatização rápida de portões']
+    desc: 'Serviço complementar de quadros de distribuição QDC com DPS anti-raios e DR, circuitos dedicados para proteção de racks, NVRs e switches, além de tomadas e iluminação técnica.',
+    highlights: ['Norma NBR 5410 com segurança total', 'Proteção DPS para CFTV IP e racks', 'Circuitos dedicados e balanceamento']
   }
 ];
 
@@ -206,11 +206,11 @@ const INTELBRAS_CATALOG: ModalImageData[] = [
 ];
 
 const FAQS = [
-  { q: 'A NDS CFTV atende quais regiões de Brasília?', a: 'Atendemos todo o Distrito Federal com equipes móveis, com destaque para Guará, Taguatinga, Asa Sul, Asa Norte, Lago Sul, Lago Norte, Park Way, Noroeste, Sudoeste e Águas Claras.' },
-  { q: 'Qual a garantia dos equipamentos e das instalações?', a: 'Todos os equipamentos originais Intelbras possuem garantia de fábrica de 1 ano. Nossos serviços contam com garantia técnica e suporte especializado no DF.' },
-  { q: 'Consigo ver minhas câmeras e abrir o portão pelo celular?', a: 'Sim! Deixamos todos os aplicativos oficiais configurados em seus celulares, tablets e computadores, permitindo visualizar imagens ao vivo e abrir portões de qualquer lugar do mundo.' },
-  { q: 'Vocês fazem manutenção em cercas elétricas e câmeras que já tenho?', a: 'Sim. Realizamos manutenção preventiva e corretiva, conserto de disparo em falso de cerca elétrica, troca de conectores oxidados e modernização de gravadores antigos.' },
-  { q: 'O orçamento tem custo?', a: 'Não! Elaboramos propostas comerciais e orçamentos técnicos detalhados com transparência e agilidade via WhatsApp.' }
+  { q: 'A NDS CFTV Digital realiza projetos completos de CFTV IP com NVR e Switches PoE em Brasília?', a: 'Sim. Projetamos e executamos sistemas completos de CFTV IP para empresas, condomínios e residências no Distrito Federal, integrando câmeras IP Intelbras, gravadores NVR, switches PoE gerenciáveis e visualização segura via rede local e celular.' },
+  { q: 'Vocês fazem cabeamento estruturado, organização de racks e configuração de switches?', a: 'Sim. Executamos cabeamento estruturado Cat6, montagem e reorganização de racks com patch panels, identificação de pontos, configuração de switches PoE gerenciáveis e segmentação por VLANs para separar CFTV IP e rede de dados.' },
+  { q: 'Quais regiões de Brasília e do Distrito Federal a NDS atende?', a: 'Atendemos Brasília e todo o Distrito Federal, com atuação prioritária no Plano Piloto, Asa Sul, Asa Norte, Sudoeste, Noroeste, Guará, Taguatinga, Lago Sul, Lago Norte e Park Way.' },
+  { q: 'Vocês realizam manutenção preventiva e corretiva em CFTV IP e redes já existentes?', a: 'Sim. Fazemos manutenção preventiva e corretiva, revitalização de racks desorganizados, substituição de switches e NVRs, troca de conectores oxidados e modernização de infraestrutura de câmeras e rede.' },
+  { q: 'Além de CFTV IP e redes, vocês atendem alarmes, cercas elétricas, portões e elétrica?', a: 'Sim! Como serviços complementares, também instalamos e prestamos manutenção em centrais de alarme, cercas elétricas, vídeo porteiros, fechaduras digitais, automatizadores de portões e quadros elétricos com DPS e DR.' }
 ];
 
 function FaqItem({ question, answer }: { question: string; answer: string; key?: React.Key }) {
@@ -283,9 +283,10 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
     "@graph": [
       {
         "@type": "LocalBusiness",
+        "@id": "https://ndscftvdigital.com.br/#localbusiness",
         "name": "NDS CFTV Digital",
         "image": IMAGES.LOGO,
-        "url": "https://ndscftvdigital.com.br",
+        "url": "https://ndscftvdigital.com.br/",
         "telephone": "+55-61-99830-8655",
         "priceRange": "$$$",
         "address": {
@@ -294,13 +295,57 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
           "addressRegion": "DF",
           "addressCountry": "BR"
         },
-        "description": "Projetos de CFTV Inteligente com equipamentos oficiais Intelbras, cabeamento estruturado de redes, instalações elétricas, cerca elétrica e vídeo porteiros no Distrito Federal."
+        "areaServed": [
+          "Brasília", "Plano Piloto", "Asa Sul", "Asa Norte", "Sudoeste",
+          "Noroeste", "Guará", "Taguatinga", "Lago Sul", "Lago Norte", "Park Way"
+        ],
+        "description": "Projetos de CFTV IP, Câmeras IP, NVRs, Switches PoE gerenciáveis, Montagem de Racks e Cabeamento Estruturado em Brasília e Distrito Federal, com serviços complementares de alarmes, cercas elétricas, portões eletrônicos, vídeo porteiros e instalações elétricas.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de CFTV IP, Redes Corporativas e Segurança Eletrônica",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Projetos e instalação de CFTV IP, Câmeras IP e NVRs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Cabeamento Estruturado, Redes e Configuração de Switches (PoE/gerenciáveis) e Racks"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Manutenção preventiva e corretiva de infraestrutura de CFTV IP e redes"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Alarmes, cercas elétricas, portões eletrônicos, vídeo porteiros e instalações elétricas"
+              }
+            }
+          ]
+        }
       },
       {
-        "@type": "Organization",
-        "name": "NDS CFTV Digital",
-        "logo": IMAGES.LOGO,
-        "url": "https://ndscftvdigital.com.br"
+        "@type": "FAQPage",
+        "@id": "https://ndscftvdigital.com.br/#faq",
+        "mainEntity": FAQS.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.a
+          }
+        }))
       }
     ]
   };
@@ -325,8 +370,8 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
   return (
     <div className="min-h-screen bg-slate-950 text-white flex flex-col selection:bg-cyan-500 selection:text-white">
       <SEOHelper 
-        title="NDS CFTV Digital | Câmeras Intelbras, Redes e Segurança em Brasília"
-        description="Especialista em segurança eletrônica no DF. CFTV Inteligente Intelbras, Redes de TI, Elétrica, Cerca Elétrica e Vídeo Porteiros no Guará, Taguatinga, Asas e região."
+        title="NDS CFTV Digital | CFTV IP, Câmeras IP, NVRs, Switches e Cabeamento Estruturado em Brasília e DF"
+        description="Especialista em projetos de CFTV IP, Câmeras IP, NVRs, Switches PoE, Racks e Cabeamento Estruturado em Brasília e DF. Soluções corporativas e condominiais com alarmes, cercas elétricas, portões e elétrica complementar."
         schema={homeSchema}
       />
 
@@ -343,18 +388,18 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
             {/* TEXTOS E CTAs */}
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-black uppercase tracking-widest">
-                <Shield className="w-4 h-4 text-amber-400" /> Segurança Eletrônica & Infraestrutura no DF
+                <Shield className="w-4 h-4 text-amber-400" /> CFTV IP, Redes & Cabeamento Estruturado no DF
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-white leading-tight">
-                Proteção Inteligente com <br />
+                CFTV IP, NVRs, Switches e <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-amber-300">
-                  Tecnologia Oficial Intelbras
+                  Cabeamento Estruturado em Brasília
                 </span>
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Projetos completos de <strong className="text-white">CFTV com Inteligência Artificial</strong>, cabeamento estruturado de redes, quadros elétricos seguros, cercas de alta proteção e vídeo porteiros para residências, condomínios e empresas em Brasília.
+                Projetos completos de <strong className="text-white">Câmeras IP, gravadores NVR, switches PoE gerenciáveis e racks estruturados</strong> para empresas, condomínios e residências no DF — com soluções complementares em alarmes, cercas elétricas, portões e elétrica.
               </p>
 
               {/* BOTÕES DE CONVERSÃO */}

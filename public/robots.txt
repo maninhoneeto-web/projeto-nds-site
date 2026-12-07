@@ -3,4 +3,19 @@ Allow: /
 Disallow: /ndsdashboard
 Disallow: /manager
 
-Sitemap: https://nds-cftv-digital.com.br/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /ndsdashboard
+Disallow: /manager
+
+User-agent: Googlebot
+Allow: /
+Disallow: /ndsdashboard
+Disallow: /manager
+
+User-agent: Bingbot
+Allow: /
+Disallow: /ndsdashboard
+Disallow: /manager
+
+Sitemap: https://ndscftvdigital.com.br/sitemap.xml

@@ -1,0 +1,23 @@
+# NDS CFTV Digital
+
+> Especialista em projetos e implantação de CFTV IP, Câmeras IP, NVRs, Switches (PoE/gerenciáveis), Montagem de Racks e Cabeamento Estruturado em Brasília e no Distrito Federal, com atendimento para empresas, condomínios, comércios e residências.
+
+## Especialidades Principais (Infraestrutura & Segurança IP)
+- **CFTV IP, Câmeras IP e NVRs**: Dimensionamento, instalação e configuração de câmeras IP Intelbras (Bullet, Dome, Speed Dome PTZ com analíticos de inteligência artificial), gravadores NVR de alta capacidade, acesso remoto seguro e armazenamento contínuo.
+- **Cabeamento Estruturado e Redes Corporativas**: Passagem e organização de cabos Cat6, certificação de pontos, implantação de infraestrutura de dados e voz para escritórios, lojas, clínicas e condomínios.
+- **Switches e Montagem de Racks**: Montagem e reorganização de racks de telecom, patch panels, switches Gigabit PoE gerenciáveis, segmentação de rede (VLAN) para tráfego dedicado de câmeras IP e proteção elétrica.
+- **Manutenção Preventiva e Corretiva**: Diagnóstico técnico, revitalização de racks, substituição de switches, fontes, conectores e modernização de sistemas de CFTV IP e redes existentes.
+
+## Serviços Complementares
+- **Alarmes e Sensores**: Instalação e configuração de centrais de alarme e sensores perimetrais/internos.
+- **Cerca Elétrica**: Proteção perimetral com centrais eletrificadoras de alta potência e hastes reforçadas.
+- **Portões Eletrônicos, Vídeo Porteiros e Controle de Acesso**: Automatização de portões, vídeo porteiros Wi-Fi (como Intelbras Allo WT7) e fechaduras digitais.
+- **Instalações Elétricas**: Quadros de distribuição (QDC) com proteção DPS anti-raios e DR, circuitos dedicados para infraestrutura de segurança e iluminação técnica.
+
+## Área de Atendimento (Brasília e Distrito Federal)
+- Brasília, Plano Piloto, Asa Sul, Asa Norte, Sudoeste, Noroeste, Guará, Taguatinga, Lago Sul, Lago Norte e Park Way.
+
+## Contato Oficial
+- **Site**: https://ndscftvdigital.com.br/
+- **Telefone / WhatsApp**: +55 61 99830-8655 (https://wa.me/5561998308655)
+- **Horário de Atendimento**: Segunda a Sábado, das 08:00 às 18:00
