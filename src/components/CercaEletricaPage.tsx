@@ -80,7 +80,7 @@ export function CercaEletricaPage() {
       "name": "NDS CFTV Digital",
       "image": IMAGES.LOGO,
       "telephone": "+55-61-99830-8655",
-      "url": "https://ndscftvdigital.com.br/cerca-eletrica",
+      "url": "https://www.ndscftvdigital.com.br/cerca-eletrica",
       "areaServed": [
         "Guará", "Taguatinga", "Asa Sul", "Asa Norte", "Lago Sul", "Lago Norte", "Park Way", "Noroeste", "Sudoeste", "Brasília"
       ]

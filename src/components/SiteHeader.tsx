@@ -49,6 +49,7 @@ export function SiteHeader() {
     { label: 'Elétrica', path: '/instalacoes-eletricas' },
     { label: 'Cerca Elétrica', path: '/cerca-eletrica' },
     { label: 'Vídeo Porteiro & Automação', path: '/video-porteiro-automacao' },
+    { label: 'DF 360', path: '/df-360-brasilia' },
     { label: 'Blog', path: '/blog' },
   ];
 
@@ -87,14 +88,14 @@ export function SiteHeader() {
         </div>
 
         {/* NAVEGAÇÃO DESKTOP */}
-        <nav className="hidden xl:flex items-center gap-6">
+        <nav className="hidden xl:flex items-center gap-3.5 2xl:gap-5">
           {NAV_LINKS.map((link) => {
             const isActive = location.pathname === link.path;
             return (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-xs font-bold uppercase tracking-wider transition-colors py-1 relative ${
+                className={`text-[11px] 2xl:text-xs font-bold uppercase tracking-wider whitespace-nowrap transition-colors py-1 relative ${
                   isActive ? 'text-cyan-400' : 'text-slate-300 hover:text-white'
                 }`}
               >

@@ -20,6 +20,7 @@ import { InstalacoesEletricasPage } from './components/InstalacoesEletricasPage'
 import { CercaEletricaPage } from './components/CercaEletricaPage';
 import { VideoPorteiroAutomacaoPage } from './components/VideoPorteiroAutomacaoPage';
 import { LinhaMiboPage } from './components/LinhaMiboPage';
+import { Df360Page } from './components/Df360Page';
 
 import { CftvInteligente } from './components/CftvInteligente';
 import { ControleAcesso } from './components/ControleAcesso';
@@ -32,6 +33,7 @@ import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { ImageModal, ModalImageData } from './components/ImageModal';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { HeroShowcaseCarousel, HeroSlide } from './components/HeroShowcaseCarousel';
 
 /* ============================
    DATA & CONFIG
@@ -283,10 +285,10 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "@id": "https://ndscftvdigital.com.br/#localbusiness",
+        "@id": "https://www.ndscftvdigital.com.br/#localbusiness",
         "name": "NDS CFTV Digital",
         "image": IMAGES.LOGO,
-        "url": "https://ndscftvdigital.com.br/",
+        "url": "https://www.ndscftvdigital.com.br/",
         "telephone": "+55-61-99830-8655",
         "priceRange": "$$$",
         "address": {
@@ -337,7 +339,7 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://ndscftvdigital.com.br/#faq",
+        "@id": "https://www.ndscftvdigital.com.br/#faq",
         "mainEntity": FAQS.map(f => ({
           "@type": "Question",
           "name": f.q,
@@ -372,15 +374,16 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
       <SEOHelper 
         title="NDS CFTV Digital | CFTV IP, Câmeras IP, NVRs, Switches e Cabeamento Estruturado em Brasília e DF"
         description="Especialista em projetos de CFTV IP, Câmeras IP, NVRs, Switches PoE, Racks e Cabeamento Estruturado em Brasília e DF. Soluções corporativas e condominiais com alarmes, cercas elétricas, portões e elétrica complementar."
+        canonical="https://www.ndscftvdigital.com.br/"
         schema={homeSchema}
       />
 
       <SiteHeader />
 
-      <main className="flex-grow pt-20">
+      <main className="flex-grow pt-24">
         
         {/* HERO SECTION DE ALTO IMPACTO (AZUL-MARINHO, AZUL ELÉTRICO E AMARELO VIBRANTE) */}
-        <section className="relative min-h-[90vh] flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-b from-[#0A1128] via-slate-950 to-slate-950 border-b border-cyan-500/20">
+        <section className="relative min-h-[85vh] flex items-center justify-center pt-10 pb-20 sm:pt-14 sm:pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-b from-[#0A1128] via-slate-950 to-slate-950 border-b border-cyan-500/20">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(6,182,212,0.18),rgba(255,255,255,0))] pointer-events-none" />
           
           <div className="max-w-7xl mx-auto relative z-10 grid lg:grid-cols-12 gap-12 items-center">
@@ -437,35 +440,64 @@ function CFTVSite({ authUser }: { authUser: User | null }) {
               </div>
             </div>
 
-            {/* FOTO HERO INTERATIVA INTELBRAS */}
+            {/* VITRINE HERO DINÂMICA E ANIMADA */}
             <div className="lg:col-span-5 flex justify-center">
-              <div 
-                className="relative group cursor-pointer max-w-md w-full"
-                onClick={() => setSelectedImage(INTELBRAS_CATALOG[0])}
-              >
-                <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 to-amber-400 rounded-3xl blur-xl opacity-40 group-hover:opacity-75 transition duration-500" />
-                <div className="relative bg-slate-900 border border-cyan-500/40 p-6 rounded-3xl shadow-2xl">
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-amber-400 bg-amber-400/10 px-3 py-1 rounded-full border border-amber-400/30">
-                      Destaque em Brasília
-                    </span>
-                    <span className="text-cyan-400 text-xs font-bold flex items-center gap-1">
-                      <ZoomIn className="w-3.5 h-3.5" /> Clique p/ Zoom
-                    </span>
-                  </div>
-
-                  <img
-                    src={IMAGES.PORTFOLIO_PTZ}
-                    alt="Speed Dome VIP PTZ Intelbras"
-                    className="w-full h-64 sm:h-72 object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-
-                  <div className="mt-4 pt-4 border-t border-white/10">
-                    <h3 className="text-lg font-black text-white uppercase">Câmera Speed Dome VIP 8232 SD IA</h3>
-                    <p className="text-slate-400 text-xs mt-1">Zoom óptico 32x com inteligência artificial para condomínios e perímetros no DF.</p>
-                  </div>
-                </div>
-              </div>
+              <HeroShowcaseCarousel
+                onSelectModal={(item) => setSelectedImage(item)}
+                slides={([
+                  {
+                    id: 'vip-ptz',
+                    badge: 'Destaque em Brasília',
+                    title: 'Câmera Speed Dome VIP 8232 SD IA',
+                    subtitle: 'Zoom óptico 32x com inteligência artificial para condomínios e perímetros no DF.',
+                    img: IMAGES.PORTFOLIO_PTZ,
+                    alt: 'Speed Dome VIP PTZ Intelbras',
+                    actionType: 'zoom',
+                    modalData: INTELBRAS_CATALOG.find(i => i.model?.includes('VIP 8232')) || INTELBRAS_CATALOG[0]
+                  },
+                  {
+                    id: 'mhdx-3116',
+                    badge: 'Gravador Multi-HD',
+                    title: 'Intelbras MHDX 3116 Multi-HD',
+                    subtitle: '16 canais, chassi 1U metálico, H.265+ e busca inteligente por pessoas e veículos.',
+                    img: IMAGES.PORTFOLIO_NVR,
+                    alt: 'Gravador Digital Intelbras MHDX 3116 Multi-HD',
+                    actionType: 'zoom',
+                    modalData: INTELBRAS_CATALOG.find(i => i.model?.includes('MHDX 3116'))
+                  },
+                  {
+                    id: 'switch-poe',
+                    badge: 'Redes & Racks',
+                    title: 'Switch Gigabit PoE Gerenciável',
+                    subtitle: 'Alimentação e dados de câmeras IP com VLANs, proteção contra surtos e organização de racks.',
+                    img: IMAGES.SERVICE_TI,
+                    alt: 'Switch Gigabit PoE Gerenciável Intelbras SG 2404 PoE',
+                    actionType: 'zoom',
+                    modalData: INTELBRAS_CATALOG.find(i => i.model?.includes('SG 2404'))
+                  },
+                  {
+                    id: 'bullet-ip',
+                    badge: 'CFTV IP Externo',
+                    title: 'Câmera Bullet IP Profissional',
+                    subtitle: 'Corpo metálico IP67, alimentação PoE e analíticos de linha e cerca virtual.',
+                    img: IMAGES.PORTFOLIO_BULLET,
+                    alt: 'Câmera Bullet IP Intelbras VIP 1130 B',
+                    actionType: 'zoom',
+                    modalData: INTELBRAS_CATALOG.find(i => i.model?.includes('VIP 1130'))
+                  },
+                  {
+                    id: 'df-360',
+                    badge: 'DF 360 • SSP-DF',
+                    title: 'Adequação Técnica para o DF 360',
+                    subtitle: 'RTSP/RTMP, 720p+, 15 FPS+ e retenção de 7 dias em Brasília e região. Toque para acessar.',
+                    img: '/assets/aistudio/banner-df-360_dea31f7c.jpg',
+                    alt: 'Adequação técnica de câmeras e CFTV IP para o programa DF 360 em Brasília - NDS CFTV Digital',
+                    imgFit: 'cover',
+                    actionType: 'route',
+                    routeTo: '/df-360-brasilia'
+                  }
+                ] as HeroSlide[])}
+              />
             </div>
 
           </div>
@@ -855,6 +887,7 @@ export default function App() {
         <Route path="/instalacoes-eletricas" element={<InstalacoesEletricasPage />} />
         <Route path="/cerca-eletrica" element={<CercaEletricaPage />} />
         <Route path="/video-porteiro-automacao" element={<VideoPorteiroAutomacaoPage />} />
+        <Route path="/df-360-brasilia" element={<Df360Page />} />
 
         {/* ROTAS EXISTENTES PRESERVADAS */}
         <Route path="/cftv-inteligente" element={<CftvInteligente />} />

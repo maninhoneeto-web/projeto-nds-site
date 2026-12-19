@@ -18,4 +18,4 @@ Allow: /
 Disallow: /ndsdashboard
 Disallow: /manager
 
-Sitemap: https://ndscftvdigital.com.br/sitemap.xml
+Sitemap: https://www.ndscftvdigital.com.br/sitemap.xml

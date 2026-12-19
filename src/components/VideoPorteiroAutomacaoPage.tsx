@@ -93,7 +93,7 @@ export function VideoPorteiroAutomacaoPage() {
       "name": "NDS CFTV Digital",
       "image": IMAGES.LOGO,
       "telephone": "+55-61-99830-8655",
-      "url": "https://ndscftvdigital.com.br/video-porteiro-automacao",
+      "url": "https://www.ndscftvdigital.com.br/video-porteiro-automacao",
       "areaServed": [
         "Guará", "Taguatinga", "Asa Sul", "Asa Norte", "Lago Sul", "Lago Norte", "Park Way", "Noroeste", "Sudoeste", "Brasília"
       ]
