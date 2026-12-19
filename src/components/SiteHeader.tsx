@@ -57,11 +57,11 @@ export function SiteHeader() {
     <header className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-300 ${
       isScrolled ? 'bg-slate-950/95 backdrop-blur-md shadow-2xl py-3 border-b border-cyan-500/20' : 'bg-slate-950/90 backdrop-blur-sm py-4 border-b border-white/10'
     }`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
         
         {/* LOGO ORIGINAL DA NDS CFTV DIGITAL - 100% PRESERVADA */}
         <div 
-          className="flex items-center gap-3.5 cursor-pointer select-none group"
+          className="flex items-center gap-3 cursor-pointer select-none group shrink-0"
           onMouseDown={handleLogoDown}
           onMouseUp={handleLogoUp}
           onTouchStart={handleLogoDown}
@@ -75,27 +75,27 @@ export function SiteHeader() {
             src={IMAGES.LOGO} 
             alt="NDS CFTV Digital" 
             referrerPolicy="no-referrer"
-            className="w-11 h-11 sm:w-13 sm:h-13 object-contain rounded-xl shadow-md border border-cyan-500/20 group-hover:border-cyan-400 transition-colors"
+            className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-xl shadow-md border border-cyan-500/20 group-hover:border-cyan-400 transition-colors shrink-0"
           />
-          <div className="flex flex-col">
-            <span className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center">
+          <div className="flex flex-col leading-tight max-w-[170px] shrink-0">
+            <span className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center whitespace-nowrap leading-none">
               NDS<span className="text-cyan-400">CFTV</span>
             </span>
-            <span className="text-[9px] uppercase tracking-[0.25em] text-slate-400 font-semibold -mt-1">
+            <span className="text-[9px] uppercase tracking-[0.22em] text-slate-400 font-semibold whitespace-nowrap mt-0.5">
               Digital • Brasília - DF
             </span>
           </div>
         </div>
 
         {/* NAVEGAÇÃO DESKTOP */}
-        <nav className="hidden xl:flex items-center gap-3.5 2xl:gap-5">
+        <nav className="hidden xl:flex items-center gap-3 2xl:gap-5 flex-nowrap shrink min-w-0">
           {NAV_LINKS.map((link) => {
             const isActive = location.pathname === link.path;
             return (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-[11px] 2xl:text-xs font-bold uppercase tracking-wider whitespace-nowrap transition-colors py-1 relative ${
+                className={`text-[11px] 2xl:text-xs font-bold uppercase tracking-tight 2xl:tracking-wider whitespace-nowrap shrink-0 transition-colors py-1 relative ${
                   isActive ? 'text-cyan-400' : 'text-slate-300 hover:text-white'
                 }`}
               >
@@ -109,18 +109,18 @@ export function SiteHeader() {
         </nav>
 
         {/* BOTÃO CTA WHATSAPP (AMARELO VIBRANTE COM GTAG) */}
-        <div className="hidden sm:flex items-center gap-3">
+        <div className="hidden sm:flex items-center gap-3 shrink-0">
           <button
             onClick={openWhatsApp}
-            className="bg-amber-400 hover:bg-amber-300 active:scale-95 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider flex items-center gap-2 shadow-lg shadow-amber-400/20 transition-all cursor-pointer"
+            className="bg-amber-400 hover:bg-amber-300 active:scale-95 text-slate-950 font-black px-4 2xl:px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider inline-flex items-center gap-2 whitespace-nowrap shrink-0 shadow-lg shadow-amber-400/20 transition-all cursor-pointer"
           >
-            <MessageCircle className="w-4 h-4 fill-slate-950" />
+            <MessageCircle className="w-4 h-4 fill-slate-950 shrink-0" />
             <span>(61) 99830-8655</span>
           </button>
         </div>
 
         {/* BOTÃO MENU MOBILE */}
-        <div className="xl:hidden flex items-center gap-2">
+        <div className="xl:hidden flex items-center gap-2 shrink-0">
           <button
             onClick={openWhatsApp}
             className="sm:hidden p-2 bg-amber-400 text-slate-950 rounded-lg active:scale-95"
