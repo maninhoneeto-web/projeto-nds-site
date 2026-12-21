@@ -120,7 +120,7 @@ export function Blog() {
     "@context": "https://schema.org",
     "@type": "Blog",
     "name": "Blog de Segurança Eletrônica NDS CFTV",
-    "url": "https://nds-cftv-digital.com.br/blog",
+    "url": "https://www.ndscftvdigital.com.br/blog",
     "publisher": {
       "@type": "Organization",
       "name": "NDS CFTV Digital",

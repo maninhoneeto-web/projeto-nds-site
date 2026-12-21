@@ -93,9 +93,11 @@ export function LinhaMiboPage() {
     },
     "description": "Instalação e configuração de câmeras Wi-Fi inteligentes Intelbras Linha Mibo iM3, iM4, iM5 e iM7 em Brasília. Sem mensalidade, com acesso total no smartphone.",
     "offers": {
-      "@type": "AggregateOffer",
+      "@type": "Offer",
       "priceCurrency": "BRL",
-      "price": "290.00"
+      "price": "290.00",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.ndscftvdigital.com.br/linha-mibo"
     }
   };
 
@@ -104,6 +106,7 @@ export function LinhaMiboPage() {
       <SEOHelper 
         title="Linha Mibo Intelbras em Brasília | Câmeras Wi-Fi iM3, iM4, iM5, iM7"
         description="Câmeras Wi-Fi Intelbras Linha Mibo no DF. Instalação e configuração rápida de iM3, iM4 360°, iM5 externa e iM7 Full Color. Atendemos Asa Sul, Asa Norte, Guará, Taguatinga e todo DF."
+        canonical="https://www.ndscftvdigital.com.br/linha-mibo"
         schema={schema}
       />
       <SiteHeader />

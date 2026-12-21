@@ -31,8 +31,8 @@ export function SegurancaBrasilia() {
     "@type": "LocalBusiness",
     "name": "NDS CFTV Digital",
     "image": IMAGES.LOGO,
-    "@id": "https://nds-cftv-digital.com.br",
-    "url": "https://nds-cftv-digital.com.br",
+    "@id": "https://www.ndscftvdigital.com.br/#localbusiness",
+    "url": "https://www.ndscftvdigital.com.br/",
     "telephone": "+55-61-99830-8655",
     "priceRange": "$$$",
     "address": {
